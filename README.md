@@ -25,7 +25,7 @@ Recent Master's of Software Engineering graduate with 5 years of experience in s
 ```yaml
 name: "Carson B. Lee"
 located_in: "Philadelphia, PA, United States"
-current_job: "Freelance Software Developer"
+current_job: "Computer Scientist"
 
 education:
   [
